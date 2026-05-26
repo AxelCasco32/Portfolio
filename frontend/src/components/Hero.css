@@ -1,0 +1,91 @@
+/* Reemplaza los gradientes y colores por estos */
+
+/* Gradiente principal */
+.btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  /* antes era #6366f1, #8b5cf6 */
+}
+
+/* Color del highlight en el nombre */
+.name-last {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4, #8b5cf6);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Eyebrow line */
+.eyebrow-line {
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+}
+
+/* Eyebrow text */
+.eyebrow-text {
+  color: #3b82f6;
+}
+
+/* Role badge */
+.role-badge {
+  background: rgba(59, 130, 246, 0.15);
+  border-color: rgba(59, 130, 246, 0.4);
+  color: #93c5fd;
+}
+
+/* Stat numbers */
+.stat-number {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Anillos orbitales */
+.ring-1 {
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.ring-2 {
+  border-color: rgba(6, 182, 212, 0.4);
+}
+
+/* Logos giratorios colores */
+/* Code2 logo: #3b82f6 (azul) */
+/* Server logo: #06b6d4 (cyan) */
+/* Database logo: #8b5cf6 (púrpura) */
+
+/* Hover en botones */
+.btn-primary:hover {
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.4);
+}
+
+/* Social links hover */
+.social-link:hover {
+  color: #3b82f6;
+}
+
+/* Tech badges hover */
+.tech-badge:hover {
+  background: rgba(59, 130, 246, 0.15);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* Pulse rings */
+.pulse-ring {
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.pulse-ring-2 {
+  background: rgba(6, 182, 212, 0.06);
+}
+
+/* Foto border */
+.profile-photo {
+  border-color: rgba(59, 130, 246, 0.4);
+}
+
+/* Overlay con gradiente que complementa la camisa celeste */
+.hero-overlay {
+  background: linear-gradient(135deg, 
+    rgba(15, 23, 42, 0.75) 0%, 
+    rgba(30, 27, 75, 0.65) 100%);
+}
