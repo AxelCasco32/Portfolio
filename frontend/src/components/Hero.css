@@ -1,91 +1,367 @@
-/* Reemplaza los gradientes y colores por estos */
-
-/* Gradiente principal */
-.btn-primary {
-  background: linear-gradient(135deg, #3b82f6, #06b6d4);
-  /* antes era #6366f1, #8b5cf6 */
+/* src/components/Hero.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* Color del highlight en el nombre */
-.name-last {
-  background: linear-gradient(135deg, #3b82f6, #06b6d4, #8b5cf6);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
 }
 
-/* Eyebrow line */
+.vanta-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  width: 100%;
+}
+
+/* ========== COLUMNA IZQUIERDA ========== */
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
 .eyebrow-line {
-  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  width: 45px;
+  height: 3px;
+  background: #3b82f6;
 }
 
-/* Eyebrow text */
 .eyebrow-text {
   color: #3b82f6;
+  font-size: 0.8rem;
+  letter-spacing: 4px;
+  font-weight: 600;
 }
 
-/* Role badge */
-.role-badge {
-  background: rgba(59, 130, 246, 0.15);
-  border-color: rgba(59, 130, 246, 0.4);
-  color: #93c5fd;
+.hero-name {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.1;
 }
 
-/* Stat numbers */
-.stat-number {
-  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+.name-first {
+  color: #ffffff;
+}
+
+.name-last {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
 }
 
-/* Anillos orbitales */
-.ring-1 {
-  border-color: rgba(59, 130, 246, 0.3);
+.hero-role {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
 }
 
-.ring-2 {
-  border-color: rgba(6, 182, 212, 0.4);
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(59, 130, 246, 0.15);
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  padding: 0.35rem 1rem;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  color: #60a5fa;
 }
 
-/* Logos giratorios colores */
-/* Code2 logo: #3b82f6 (azul) */
-/* Server logo: #06b6d4 (cyan) */
-/* Database logo: #8b5cf6 (púrpura) */
-
-/* Hover en botones */
-.btn-primary:hover {
-  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.4);
+.role-separator {
+  color: rgba(255, 255, 255, 0.3);
 }
 
-/* Social links hover */
-.social-link:hover {
+.role-text {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+}
+
+.hero-description {
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+  font-size: 0.95rem;
+  max-width: 500px;
+}
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number {
+  font-size: 1.8rem;
+  font-weight: 800;
   color: #3b82f6;
 }
 
-/* Tech badges hover */
+.stat-label {
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.stat-divider {
+  width: 1px;
+  height: 35px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.hero-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.tech-badge {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.35rem 0.9rem;
+  border-radius: 30px;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: default;
+  transition: all 0.3s ease;
+}
+
 .tech-badge:hover {
   background: rgba(59, 130, 246, 0.15);
   border-color: rgba(59, 130, 246, 0.3);
+  transform: translateY(-2px);
 }
 
-/* Pulse rings */
-.pulse-ring {
-  background: rgba(59, 130, 246, 0.08);
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
 }
 
-.pulse-ring-2 {
-  background: rgba(6, 182, 212, 0.06);
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #3b82f6;
+  color: white;
+  padding: 0.75rem 1.8rem;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
 
-/* Foto border */
+.btn-primary:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: white;
+  padding: 0.75rem 1.8rem;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  border-color: #3b82f6;
+  background: rgba(59, 130, 246, 0.1);
+  transform: translateY(-2px);
+}
+
+.btn-icon {
+  transition: transform 0.3s ease;
+}
+
+.btn-primary:hover .btn-icon {
+  transform: translateX(4px);
+}
+
+.hero-social {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.social-link {
+  color: rgba(255, 255, 255, 0.5);
+  transition: all 0.3s ease;
+  padding: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-link:hover {
+  color: #3b82f6;
+  transform: translateY(-3px);
+}
+
+/* ========== COLUMNA DERECHA - FOTO ========== */
+.hero-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .profile-photo {
-  border-color: rgba(59, 130, 246, 0.4);
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
 }
 
-/* Overlay con gradiente que complementa la camisa celeste */
-.hero-overlay {
-  background: linear-gradient(135deg, 
-    rgba(15, 23, 42, 0.75) 0%, 
-    rgba(30, 27, 75, 0.65) 100%);
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1024px) {
+  .hero-grid {
+    gap: 2rem;
+  }
+  
+  .hero-name {
+    font-size: 3rem;
+  }
+  
+  .profile-photo {
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+  
+  .hero-left {
+    align-items: center;
+    order: 2;
+  }
+  
+  .hero-description {
+    text-align: center;
+    max-width: 100%;
+  }
+  
+  .hero-stats {
+    justify-content: center;
+  }
+  
+  .hero-tech {
+    justify-content: center;
+  }
+  
+  .hero-buttons {
+    justify-content: center;
+  }
+  
+  .hero-social {
+    justify-content: center;
+  }
+  
+  .hero-right {
+    order: 1;
+  }
+  
+  .profile-photo {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-container {
+    padding: 2rem 1rem;
+  }
+  
+  .hero-name {
+    font-size: 2rem;
+  }
+  
+  .hero-stats {
+    gap: 1rem;
+  }
+  
+  .stat-number {
+    font-size: 1.4rem;
+  }
+  
+  .stat-label {
+    font-size: 0.55rem;
+  }
+  
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .btn-primary, .btn-secondary {
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .profile-photo {
+    max-width: 250px;
+  }
 }
